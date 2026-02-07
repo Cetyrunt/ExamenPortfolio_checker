@@ -1,13 +1,13 @@
 from pathlib import Path
 
 REQUIRED_FOLDERS = [
-    "ExamenPortfolio",
-    "ExamenPortfolio/Planning",
-    "ExamenPortfolio/Planning/A1",
-    "ExamenPortfolio/Planning/A2",
-    "ExamenPortfolio/Ontwerpen",
-    "ExamenPortfolio/Ontwerpen/B1",
-    "ExamenPortfolio/Ontwerpen/B2"
+    "Planning",
+    "Planning/A1",
+    "Planning/A2",
+    "Ontwerpen",
+    "Ontwerpen/B1",
+    "Ontwerpen/B2",
+    "Ontwerpen/B3"
 ]
 
 def ensure_structure(base_path: Path):
